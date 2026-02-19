@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+    <link rel="stylesheet" href="static/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</head>
+<body>
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+       <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Employee Management System</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class=" nav-link " aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Manage</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Approvals</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Tools
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">ID Card</a></li>
+            <li><a class="dropdown-item" href="#">Export Data</a></li>
+          </ul>
+        </li>
+        <div class="d-flex justify-content-end gap-3 mt-2">
+          <li><button class="btn btn-secondary">Sign Up</button></li>
+          <li><button class="btn btn-secondary">Log Out</button></li>
+        </div>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <h1 >Employee Management System</h1>
+  <br>
+  <h5>Manage employee records efficiently.</h5>
+</div> 
+
+
+<div class="box mt-4">
+  <div class="row g-3 text-center justify-content-center">
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card shadow p-3">
+        <h5><i class="bi bi-people-fill"></i>Total Employees</h5>
+        <h4>20</h4>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card shadow p-3">
+        <h5><i class="bi bi-building"></i>
+Departments</h5>
+        <h4>5</h4>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="card shadow p-3">
+        <h5><i class="bi bi-person-plus-fill"></i>
+New Hires</h5>
+        <h4>3</h4>
+      </div>
+    </div>
+
+
+    <div class="row g-3 text-center justify-content-center">
+      <!-- Add and View employee -->
+       <div class=" col-lg-3 col-md-6">
+        <div class="box-container card shadow p-3">
+          <h5>
+            <i class="bi bi-person-add me-2"></i>
+            Add Employee
+          </h5>
+          <div class="mt-2">
+            <a href="./reg" class="btn btn-primary btn-sm">Add</a>
+          </div>
+        </div>
+      </div>
+      <!-- View Employee -->
+      <div class="col-lg-3 col-md-6">
+        <div class=" box-container card shadow p-3">
+          <h5>
+            <i class="bi bi-eye-fill me-2"></i>
+            View Employees
+          </h5>
+          <div class="mt-2">
+            <a href="./show" class="btn btn-success btn-sm">
+              View
+            </a>
+          </div>
+        </div>
+    </div>
+    </div>
+    <p>{{msg}}</p>
+    
+    <!-- Footer -->
+
+    <footer class="bg-dark text-light pt-4 mt-5">
+      <div class="foot">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h5>Employee Management System</h5>
+            <p class="small">A small Plateform so manage employees,<br>
+              department,attendance,payroll, and approvals efficiently.</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">Dashboard</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Employees</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Departments</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Attendance</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h5>Contact</h5>
+            <p class="small mb-1">support@system.com</p>
+            <p class="small mb-1">+91 9876541230</p>
+            <p class="small">College Campus ERP System</p>
+          </div>
+        </div>
+
+        <hr class="bg-bright">
+        <div class="text-center pb-3">
+          <small>
+            2026 Employee Management System | Designed for Campus ERP
+          </small>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>
